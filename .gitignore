@@ -1,0 +1,78 @@
+# -------------------------------------------------
+# Compiled binaries and executables
+# Jangan pernah commit file binary yang sudah dikompilasi
+main
+bot-penjualan
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# -------------------------------------------------
+# Go specific files
+# 'vendor' tidak perlu di-commit jika menggunakan Go modules
+vendor/
+# File test dan coverage
+*.test
+*.prof
+coverage.out
+
+# -------------------------------------------------
+# IDE and editor specific files
+# File konfigurasi dan cache dari editor Anda
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# -------------------------------------------------
+# OS generated files
+# File yang dibuat otomatis oleh sistem operasi
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# -------------------------------------------------
+# Logs and runtime data
+# File log yang dihasilkan saat aplikasi berjalan
+*.log
+logs/
+*.log.*
+
+# -------------------------------------------------
+# Configuration files with secrets
+# PENTING: File konfigurasi yang berisi token, password, dll.
+.env
+.env.local
+.env.*.local
+config.json
+config.yaml
+config.yml
+config.toml
+
+# -------------------------------------------------
+# Database files
+# File database yang berisi data user, bukan skemanya
+*.db
+*.sqlite
+*.sqlite3
+
+# -------------------------------------------------
+# Temporary files
+# File sementara yang tidak penting
+*.tmp
+*.temp
+*.pid
+*.seed
+
+# -------------------------------------------------
+# Deployment and build artifacts
+# Folder build atau distribusi
+dist/
+build/
